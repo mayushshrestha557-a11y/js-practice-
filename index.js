@@ -1,11 +1,15 @@
-alert("Hello");
-alert("I am Mayush");
-alert("I started to learn JavaScript");
+let hotel = {
+  name: "Mayush Hotel",
+  location: "Narayangarh, Nepal",
+  price: 5000,
+  available: true
+};
 
-let name = "Mayush";
-let age = 25;
-let country = "Nepal";
+document.getElementById("hotelName").textContent = hotel.name;
 
-console.log(name);
-console.log(age);
-console.log(country);
+document.getElementById("hotelLocation").textContent = hotel.location;
+
+document.getElementById("hotelPrice").textContent = "Rs. " + hotel.price;
+
+document.getElementById("roomStatus").textContent =
+  hotel.available ? "Rooms Available" : "No Rooms Available";
